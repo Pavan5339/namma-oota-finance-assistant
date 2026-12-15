@@ -95,6 +95,14 @@ def handle_telegram(update: dict, token: str | None) -> dict:
 
 def app(environ, start_response):
     path = environ.get("PATH_INFO", "/").rstrip("/") or "/"
+    # Hosted runtimes rewrite /api/ask and /health onto this one function and may
+    # hand us the rewritten path, so route on the suffix as well as the exact path.
+    if path.endswith("/ask"):
+        path = "/api/ask"
+    elif path.endswith("/health"):
+        path = "/health"
+    elif path.endswith("/telegram"):
+        path = "/telegram"
     method = environ.get("REQUEST_METHOD", "GET").upper()
 
     if path == "/" and method == "GET":

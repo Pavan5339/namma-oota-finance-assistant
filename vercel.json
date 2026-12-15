@@ -1,19 +1,12 @@
 {
-  "version": 2,
-  "builds": [
-    {
-      "src": "api/index.py",
-      "use": "@vercel/python",
-      "config": {
-        "includeFiles": ["app/**", "data/raw/**", "public/**"]
-      }
+  "functions": {
+    "api/index.py": {
+      "includeFiles": ["app/**", "data/raw/**"]
     }
-  ],
-  "routes": [
-    { "src": "/api/(.*)", "dest": "/api/index.py" },
-    { "src": "/telegram", "dest": "/api/index.py" },
-    { "src": "/health", "dest": "/api/index.py" },
-    { "handle": "filesystem" },
-    { "src": "/(.*)", "dest": "/api/index.py" }
+  },
+  "rewrites": [
+    { "source": "/api/ask", "destination": "/api/index.py" },
+    { "source": "/health", "destination": "/api/index.py" },
+    { "source": "/telegram", "destination": "/api/index.py" }
   ]
 }
