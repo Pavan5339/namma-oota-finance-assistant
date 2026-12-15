@@ -130,6 +130,7 @@ No dependencies, Python 3.9+:
 make run          # http://localhost:8000
 make test         # 25 reconciliation tests
 make report       # tie-out table against the Summary tab
+python3 tools/smoke.py https://namma-oota-finance-assistant.vercel.app   # check a deployment
 ```
 
 Deployed on Vercel at https://namma-oota-finance-assistant.vercel.app through `api/index.py`,
