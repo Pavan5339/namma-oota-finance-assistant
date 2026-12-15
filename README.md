@@ -5,8 +5,8 @@ question in plain English, it answers with the number, the workings, and where t
 number came from. Every figure is computed from the sheets at the moment you ask;
 nothing is a pre-written report.
 
-**Live demo:** _LIVE_LINK_
-**Repo:** _REPO_LINK_
+**Live demo:** https://namma-oota-finance-assistant.vercel.app
+**Repo:** https://github.com/Pavan5339/namma-oota-finance-assistant
 
 Ask it:
 
@@ -132,8 +132,9 @@ make test         # 25 reconciliation tests
 make report       # tie-out table against the Summary tab
 ```
 
-Deployed on Vercel through `api/index.py`, which wraps the same WSGI app
-(`app/server.py`); `vercel.json` bundles the data and the UI with the function.
+Deployed on Vercel at https://namma-oota-finance-assistant.vercel.app through `api/index.py`,
+which wraps the same WSGI app (`app/server.py`); `vercel.json` bundles the data and the UI
+with the function.
 Because the client sends its conversation context back with each message, the
 serverless version keeps follow-ups without server-side state.
 
