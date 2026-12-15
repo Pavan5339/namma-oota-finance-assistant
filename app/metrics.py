@@ -156,7 +156,7 @@ def best_outlet(d: Data, q: dict) -> Answer:
     top_name, top = ranked[0]
     top_channel = max(top["channels"].items(), key=lambda kv: kv[1])
     headline = (f"{top_name} did best in {util.month_label(month)}: {util.money(top['net'])} net sales "
-                f"({util.short_inr(top['net'])}), {top['orders']:,} orders.")
+                f"from {top['orders']:,} orders.")
     body = [f"Its biggest channel was {top_channel[0]} at {util.money(top_channel[1])}."]
     notes = []
     if prior:
