@@ -39,7 +39,8 @@ def main(argv: list[str]) -> int:
     print(f"smoke-testing {base}")
     failures = 0
     ctx: dict = {}
-    for question, needles in EXPECT:
+    first_ctx: dict = {}
+    for i, (question, needles) in enumerate(EXPECT):
         try:
             out = ask(base, question, ctx)
         except Exception as exc:
@@ -47,6 +48,8 @@ def main(argv: list[str]) -> int:
             failures += 1
             continue
         ctx = out.get("ctx") or {}
+        if i == 0:
+            first_ctx = ctx
         text = out.get("text", "")
         missing = [n for n in needles if n not in text]
         if missing:
@@ -57,7 +60,7 @@ def main(argv: list[str]) -> int:
 
     # a follow-up must switch the slot, not restart the conversation
     try:
-        out = ask(base, "and Swiggy?", ctx)
+        out = ask(base, "and Swiggy?", first_ctx)
         ok = "Swiggy paid" in out.get("text", "")
         print(f"  {'ok  ' if ok else 'FAIL'} follow-up 'and Swiggy?'")
         failures += 0 if ok else 1
