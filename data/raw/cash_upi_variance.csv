@@ -1,0 +1,160 @@
+Date,Outlet,Cashier,Cash as per POS,UPI as per POS,Cash counted at closing,UPI as per payment app report,Cash difference,UPI difference,Net difference,Cashier remarks
+01-Sep-2026,Indiranagar,Asif,10508,23948.13,10528,23948.13,20,0,20,cust left change
+01-Sep-2026,Whitefield,Rakesh,9379,21995.89,8519,22555.89,-860,560,-300,short at closing
+02-Sep-2026,Whitefield,Rakesh,11455,22259.71,10305,23409.71,-1150,1150,0,phonepe payment entered cash by mistake
+03-Sep-2026,Koramangala,Lokesh,11490,23908.34,9290,26108.34,-2200,2200,0,UPI rung as cash
+04-Sep-2026,Koramangala,Manju,16763,32899.9,16583,33079.9,-180,180,0,
+04-Sep-2026,Whitefield,Divya,10289,24067.22,9389,24967.22,-900,900,0,"cust paid gpay, billed as cash"
+05-Sep-2026,Indiranagar,Asif,11762,29705.28,11202,30265.28,-560,560,0,"QR payment, cash key pressed"
+07-Sep-2026,Indiranagar,Pooja,9925,22517.49,9825,22517.49,-100,0,-100,short at closing
+07-Sep-2026,JP Nagar,Harish,8348,17384.52,8048,17384.52,-300,0,-300,change given extra
+07-Sep-2026,Electronic City,Santosh,3005,6382.08,2255,6382.08,-750,0,-750,short at closing
+08-Sep-2026,Jayanagar,Girish,8192,19809.85,7742,20259.85,-450,450,0,"QR payment, cash key pressed"
+09-Sep-2026,Indiranagar,Pooja,13282,23663.94,13102,23843.94,-180,180,0,
+09-Sep-2026,HSR Layout,Shilpa,9750,22622.29,8850,23522.29,-900,900,0,
+09-Sep-2026,Jayanagar,Sowmya,8849,17768.73,8349,17768.73,-500,0,-500,change given extra
+09-Sep-2026,Malleswaram,Nandini,9077,17470.54,9127,17470.54,50,0,50,excess cash
+10-Sep-2026,Indiranagar,Asif,10162,23179.94,8682,24659.94,-1480,1480,0,
+10-Sep-2026,Whitefield,Rakesh,9850,21358.82,9900,21358.82,50,0,50,excess cash
+11-Sep-2026,Indira Nagar,Asif,12857,28759.11,12617,28999.11,-240,240,0,phonepe payment entered cash by mistake
+11-Sep-2026,Electronic City,Santosh,2803,6756.44,2603,6756.44,-200,0,-200,cash short
+12-Sep-2026,Koramangala,Lokesh,19066,37876.87,18746,38196.87,-320,320,0,"cust paid gpay, billed as cash"
+13-Sep-2026,Indiranagar,Asif,9354,22803.69,8204,23953.69,-1150,1150,0,"QR payment, cash key pressed"
+13-Sep-2026,Jayanagar,Sowmya,10583,20791.45,10403,20971.45,-180,180,0,"QR payment, cash key pressed"
+13-Sep-2026,JP Nagar,Harish,7119,15175.04,7269,14825.04,150,-350,-200,cash bill entered as UPI; 
+13-Sep-2026,Malleshwaram,Ramesh,7791,15490.9,7741,15490.9,-50,0,-50,
+14-Sep-2026,Koramangala,Lokesh,15918,32309.38,15818,32309.38,-100,0,-100,short at closing
+14-Sep-2026,Jayanagar,Girish,9626,25915.2,9526,25915.2,-100,0,-100,
+14-Sep-2026,Malleswaram,Ramesh,12629,21650.67,12529,21650.67,-100,0,-100,cash short
+15-Sep-2026,Koramangala,Manju,11846,22777.71,10776,23097.71,-1070,320,-750,phonepe payment entered cash by mistake; cash short
+15-Sep-2026,HSR Layout,Shilpa,8441,16642.52,8241,16642.52,-200,0,-200,short at closing
+16-Sep-2026,HSR Layout,Naveen,8261,17370.34,7761,17370.34,-500,0,-500,
+16-Sep-2026,Jayanagar,Girish,9957,22038.78,10057,22038.78,100,0,100,
+16-Sep-2026,JP Nagar,Harish,8601,19634.85,9421,18814.85,820,-820,0,"billed UPI, cust gave cash"
+16-Sep-2026,Malleshwaram,Ramesh,7502,17383.54,8122,16563.54,620,-820,-200,short at closing
+16-Sep-2026,Electronic City,Ayesha,3176,7053.15,2996,7233.15,-180,180,0,"QR payment, cash key pressed"
+17-Sep-2026,JP Nagar,Harish,8296,18151.97,8546,17951.97,250,-200,50,cash bill entered as UPI; cust left change
+17-Sep-2026,Electronic City,Santosh,3072,6871.52,2712,7431.52,-360,560,200,"QR payment, cash key pressed; cust left change"
+18-Sep-2026,Koramangala,Manju,13294,30390.14,12394,31290.14,-900,900,0,phonepe payment entered cash by mistake
+18-Sep-2026,Whitefield,Divya,11782,26175.46,9582,28375.46,-2200,2200,0,phonepe payment entered cash by mistake
+18-Sep-2026,JP Nagar,Bhavya,9021,15622.7,8521,15622.7,-500,0,-500,cash short
+19-Sep-2026,Electronic City,Santosh,4089,8552.05,3759,8732.05,-330,180,-150,phonepe payment entered cash by mistake; cash short
+20-Sep-2026,Indiranagar,Pooja,14233,29622.18,13733,29622.18,-500,0,-500,change given extra
+20-Sep-2026,Electronic City,Santosh,4081,6841.28,3181,7741.28,-900,900,0,
+21-Sep-2026,Koramangala,Manju,7535,15097.51,6975,15657.51,-560,560,0,
+22-Sep-2026,Indira Nagar,Pooja,10406,25430.78,8206,27630.78,-2200,2200,0,phonepe payment entered cash by mistake
+22-Sep-2026,Jayanagar,Sowmya,10248,20834.74,10198,20834.74,-50,0,-50,change given extra
+22-Sep-2026,Electronic City,Santosh,2990,6278.79,2890,6078.79,-100,-200,-300,"billed UPI, cust gave cash; "
+23-Sep-2026,Jayanagar,Girish,9204,17778.07,6104,20878.07,-3100,3100,0,"QR payment, cash key pressed"
+23-Sep-2026,JP Nagar,Bhavya,8358,18124.18,8708,17774.18,350,-350,0,cash bill entered as UPI
+23-Sep-2026,Electronic City,Santosh,2947,6226.65,747,8426.65,-2200,2200,0,UPI rung as cash
+25-Sep-2026,Jayanagar,Girish,9363,20893.14,9413,20893.14,50,0,50,cust left change
+25-Sep-2026,Malleshwaram,Ramesh,8565,20768.09,8515,20768.09,-50,0,-50,short at closing
+26-Sep-2026,Indiranagar,Pooja,15663,28030.16,15513,28030.16,-150,0,-150,cash short
+26-Sep-2026,Whitefield,Rakesh,10297,23464.17,10197,23464.17,-100,0,-100,short at closing
+26-Sep-2026,Jayanagar,Sowmya,14014,28099.23,13114,28999.23,-900,900,0,
+27-Sep-2026,Indiranagar,Pooja,15336,31229.46,14556,32009.46,-780,780,0,phonepe payment entered cash by mistake
+27-Sep-2026,Electronic City,Santosh,3320,6642.77,3080,6882.77,-240,240,0,"QR payment, cash key pressed"
+28-Sep-2026,Whitefield,Rakesh,11590,23496.33,11610,23496.33,20,0,20,cust left change
+28-Sep-2026,Jayanagar,Girish,8995,20601.07,6795,22801.07,-2200,2200,0,"cust paid gpay, billed as cash"
+28-Sep-2026,Malleswaram,Nandini,9451,19652.35,9271,19832.35,-180,180,0,"cust paid gpay, billed as cash"
+28-Sep-2026,Electronic City,Ayesha,3044,6604.69,2994,6604.69,-50,0,-50,change given extra
+29-Sep-2026,Indiranagar,Pooja,11875,26253.74,11375,26253.74,-500,0,-500,
+29-Sep-2026,Whitefield,Rakesh,10776,21010.44,10626,21010.44,-150,0,-150,cash short
+29-Sep-2026,Jayanagar,Girish,9250,21038.82,9010,21278.82,-240,240,0,UPI rung as cash
+30-Sep-2026,JP Nagar,Bhavya,8547,18723.1,9367,17903.1,820,-820,0,"billed UPI, cust gave cash"
+01-Oct-2026,Jayanagar,Girish,8542,17913.38,8742,17913.38,200,0,200,excess cash
+05-Oct-2026,Jayanagar,Sowmya,5138,13675.77,4578,14235.77,-560,560,0,phonepe payment entered cash by mistake
+05-Oct-2026,JP Nagar,Bhavya,4874,11967.4,3974,12867.4,-900,900,0,UPI rung as cash
+06-Oct-2026,Jayanagar,Sowmya,10180,19776.28,10080,19776.28,-100,0,-100,cash short
+06-Oct-2026,Malleshwaram,Nandini,6427,16451.21,5277,17601.21,-1150,1150,0,
+08-Oct-2026,HSR Layout,Naveen,9385,18755.43,7185,20955.43,-2200,2200,0,"QR payment, cash key pressed"
+09-Oct-2026,JP Nagar,Bhavya,6973,13488.49,6793,13668.49,-180,180,0,"QR payment, cash key pressed"
+10-Oct-2026,JP Nagar,Bhavya,11785,19579.56,11485,19579.56,-300,0,-300,short at closing
+11-Oct-2026,Indiranagar,Asif,13633,31540.39,13833,31540.39,200,0,200,
+11-Oct-2026,JP Nagar,Bhavya,10253,22801.98,8053,25001.98,-2200,2200,0,
+12-Oct-2026,Whitefield,Rakesh,10781,21838.42,10681,21838.42,-100,0,-100,short at closing
+13-Oct-2026,HSR Layout,Shilpa,10152,21952.72,10052,21952.72,-100,0,-100,
+13-Oct-2026,Whitefield,Rakesh,8247,20391.25,9067,19571.25,820,-820,0,
+13-Oct-2026,Electronic City,Ayesha,3074,5271.8,3424,4921.8,350,-350,0,
+14-Oct-2026,HSR Layout,Naveen,10862,21697.27,10302,22257.27,-560,560,0,
+15-Oct-2026,Jayanagar,Sowmya,13346,24236.05,13396,24236.05,50,0,50,
+16-Oct-2026,Indira Nagar,Asif,9993,27930.29,8513,29410.29,-1480,1480,0,"QR payment, cash key pressed"
+17-Oct-2026,Malleshwaram,Ramesh,12807,27068.21,12057,27068.21,-750,0,-750,change given extra
+17-Oct-2026,Electronic City,Ayesha,4256,8308.99,5076,7488.99,820,-820,0,
+18-Oct-2026,Malleshwaram,Ramesh,11941,25816.94,11381,26376.94,-560,560,0,"cust paid gpay, billed as cash"
+19-Oct-2026,Indira Nagar,Asif,10231,24123.03,10131,24123.03,-100,0,-100,change given extra
+19-Oct-2026,Whitefield,Divya,11276,19753.31,10736,20313.31,-540,560,20,cust left change
+19-Oct-2026,Jayanagar,Girish,8127,22599.7,7677,23049.7,-450,450,0,UPI rung as cash
+19-Oct-2026,Malleshwaram,Nandini,10183,18620.01,9403,19400.01,-780,780,0,"QR payment, cash key pressed"
+20-Oct-2026,HSR Layout,Shilpa,10749,26455.64,10699,26455.64,-50,0,-50,change given extra
+20-Oct-2026,Jayanagar,Sowmya,11863,26444.66,11663,26444.66,-200,0,-200,change given extra
+21-Oct-2026,Koramangala,Lokesh,12170,27953.96,9270,31053.96,-2900,3100,200,"QR payment, cash key pressed; cust left change"
+22-Oct-2026,Whitefield,Divya,13073,26675.72,11593,28155.72,-1480,1480,0,"QR payment, cash key pressed"
+22-Oct-2026,Electronic City,Ayesha,3155,5502.96,3555,5152.96,400,-350,50,"billed UPI, cust gave cash; excess cash"
+23-Oct-2026,Koramangala,Manju,12132,29803.31,11812,30123.31,-320,320,0,phonepe payment entered cash by mistake
+23-Oct-2026,Whitefield,Divya,11990,26469.7,11540,26919.7,-450,450,0,phonepe payment entered cash by mistake
+23-Oct-2026,Jayanagar,Girish,9739,24051.38,9419,24371.38,-320,320,0,"cust paid gpay, billed as cash"
+25-Oct-2026,HSR Layout,Naveen,11010,24989.14,10450,25549.14,-560,560,0,phonepe payment entered cash by mistake
+25-Oct-2026,Jayanagar,Girish,10353,26783.56,10553,26783.56,200,0,200,cust left change
+26-Oct-2026,Koramangala,Manju,13543,25705.78,12483,26265.78,-1060,560,-500,"QR payment, cash key pressed; change given extra"
+26-Oct-2026,Whitefield,Rakesh,8670,21068.22,8110,21628.22,-560,560,0,
+26-Oct-2026,Jayanagar,Girish,10465,20301.28,11715,19051.28,1250,-1250,0,cash bill entered as UPI
+27-Oct-2026,Whitefield,Divya,10271,22632.45,10121,22632.45,-150,0,-150,change given extra
+27-Oct-2026,Malleshwaram,Ramesh,9009,19257.88,7859,20407.88,-1150,1150,0,phonepe payment entered cash by mistake
+28-Oct-2026,Malleswaram,Ramesh,7472,16633.02,6022,17783.02,-1450,1150,-300,UPI rung as cash; cash short
+29-Oct-2026,Indiranagar,Pooja,9698,22419.35,9378,22739.35,-320,320,0,
+30-Oct-2026,Malleshwaram,Nandini,8018,20280.72,7868,20280.72,-150,0,-150,short at closing
+31-Oct-2026,HSR Layout,Naveen,12584,27501.32,12134,27951.32,-450,450,0,"QR payment, cash key pressed"
+01-Nov-2026,HSR Layout,Naveen,11352,30198.05,11202,30198.05,-150,0,-150,short at closing
+01-Nov-2026,Malleshwaram,Nandini,12647,30312.49,12597,30312.49,-50,0,-50,
+01-Nov-2026,Electronic City,Ayesha,5308,9756.43,4858,10206.43,-450,450,0,phonepe payment entered cash by mistake
+02-Nov-2026,Kormangala,Lokesh,8312,16528.93,7812,16528.93,-500,0,-500,
+02-Nov-2026,HSR Layout,Naveen,5375,13782.47,5175,13782.47,-200,0,-200,
+02-Nov-2026,Malleshwaram,Nandini,4943,13212.65,2743,15412.65,-2200,2200,0,"cust paid gpay, billed as cash"
+02-Nov-2026,Electronic City,Ayesha,2027,4599.54,100,6526.54,-1927,1927,0,UPI rung as cash
+03-Nov-2026,HSR Layout,Naveen,9512,18709.98,9192,19029.98,-320,320,0,
+03-Nov-2026,Jayanagar,Girish,9426,17591.09,8976,18041.09,-450,450,0,"QR payment, cash key pressed"
+04-Nov-2026,Malleshwaram,Ramesh,6493,17463.94,6343,17463.94,-150,0,-150,cash short
+05-Nov-2026,Koramangala,Lokesh,12287,25287.2,11987,25287.2,-300,0,-300,cash short
+05-Nov-2026,Electronic City,Santosh,3403,6755.69,1923,8235.69,-1480,1480.000000000001,9.094947017729282e-13,phonepe payment entered cash by mistake
+07-Nov-2026,Koramangala,Lokesh,16540,30655.8,16220,30975.8,-320,320,0,phonepe payment entered cash by mistake
+07-Nov-2026,Jayanagar,Sowmya,13563,31189.62,14383,30369.62,820,-820,0,cash bill entered as UPI
+08-Nov-2026,Koramangala,Manju,11858,23823.69,11558,23823.69,-300,0,-300,
+08-Nov-2026,Whitefield,Divya,8783,19497.03,8633,19497.03,-150,0,-150,short at closing
+08-Nov-2026,JP Nagar,Bhavya,7676,18824.93,4576,21924.93,-3100,3100,0,"cust paid gpay, billed as cash"
+08-Nov-2026,Malleshwaram,Nandini,8287,16163.82,6087,18363.82,-2200,2200,0,"cust paid gpay, billed as cash"
+09-Nov-2026,JP Nagar,Harish,6862,16320.55,4662,18520.55,-2200,2200,0,phonepe payment entered cash by mistake
+10-Nov-2026,Indiranagar,Asif,11991,27985.89,10511,29465.89,-1480,1480,0,"cust paid gpay, billed as cash"
+11-Nov-2026,HSR Layout,Shilpa,8102,17618.55,7922,17798.55,-180,180,0,phonepe payment entered cash by mistake
+12-Nov-2026,Koramangala,Manju,12981,28635.43,12801,28815.43,-180,180,0,
+12-Nov-2026,Indira Nagar,Asif,9407,20272.62,7927,21752.62,-1480,1480,0,"QR payment, cash key pressed"
+13-Nov-2026,Indira Nagar,Pooja,14029,25511.26,11129,28611.26,-2900,3100,200,"QR payment, cash key pressed; excess cash"
+14-Nov-2026,Koramangala,Manju,13825,36228.67,13625,36228.67,-200,0,-200,
+14-Nov-2026,HSR Layout,Naveen,10895,22821.88,7795,25921.88,-3100,3100,0,"cust paid gpay, billed as cash"
+16-Nov-2026,Jayanagar,Sowmya,9848,21794.93,8948,22694.93,-900,900,0,"cust paid gpay, billed as cash"
+16-Nov-2026,JP Nagar,Harish,7471,18119.89,7171,18119.89,-300,0,-300,cash short
+16-Nov-2026,Electronic City,Ayesha,3306,5683.6,2836,6003.6,-470,320,-150,
+17-Nov-2026,JP Nagar,Harish,8944,17756.47,8644,17756.47,-300,0,-300,change given extra
+17-Nov-2026,Electronic City,Santosh,2908,6533.75,2348,7093.75,-560,560,0,UPI rung as cash
+18-Nov-2026,HSR Layout,Naveen,9085,20407.47,8845,20647.47,-240,240,0,
+18-Nov-2026,Whitefield,Divya,10190,20348.48,9950,20588.48,-240,240,0,"QR payment, cash key pressed"
+18-Nov-2026,Electronic City,Ayesha,2584,5888.26,384,8088.26,-2200,2200,0,"QR payment, cash key pressed"
+19-Nov-2026,Malleshwaram,Ramesh,10909,19373.38,9429,20853.38,-1480,1480,0,UPI rung as cash
+20-Nov-2026,Indiranagar,Pooja,12659,25082.64,11179,26562.64,-1480,1480,0,phonepe payment entered cash by mistake
+20-Nov-2026,HSR Layout,Shilpa,10048,21507.3,10398,21157.3,350,-350,0,cash bill entered as UPI
+20-Nov-2026,Malleshwaram,Ramesh,10243,18430.07,9743,18430.07,-500,0,-500,cash short
+21-Nov-2026,Electronic City,Santosh,2327,4489.62,847,5969.62,-1480,1480,0,"cust paid gpay, billed as cash"
+22-Nov-2026,Electronic City,Santosh,2083,4420.47,1033,5320.47,-1050,900,-150,change given extra
+23-Nov-2026,Koramangala,Lokesh,12611,23392.29,9511,26492.29,-3100,3100,0,"QR payment, cash key pressed"
+23-Nov-2026,Jayanagar,Sowmya,8111,20826.22,7661,21276.22,-450,450,0,"cust paid gpay, billed as cash"
+24-Nov-2026,Koramangala,Manju,15032,28062.05,14832,28062.05,-200,0,-200,short at closing
+24-Nov-2026,Whitefield,Rakesh,7979,20996.22,7079,21896.22,-900,900,0,"cust paid gpay, billed as cash"
+25-Nov-2026,Electronic City,Santosh,2903,5614.36,2753,5614.36,-150,0,-150,short at closing
+27-Nov-2026,Malleshwaram,Ramesh,10244,20580.53,10194,20580.53,-50,0,-50,short at closing
+27-Nov-2026,Electronic City,Santosh,3400,5747.75,3100,5747.75,-300,0,-300,cash short
+29-Nov-2026,HSR Layout,Shilpa,12770,26564.24,12790,26564.24,20,0,20,
+29-Nov-2026,Whitefield,Divya,14479,27865.08,13329,29015.08,-1150,1150,0,"QR payment, cash key pressed"
+29-Nov-2026,Malleshwaram,Ramesh,7938,19915.14,7788,19915.14,-150,0,-150,short at closing
+30-Nov-2026,Jayanagar,Girish,9493,19532.24,9343,19532.24,-150,0,-150,
+30-Nov-2026,Malleshwaram,Ramesh,9489,16851.18,10309,16031.18,820,-820,0,"billed UPI, cust gave cash"

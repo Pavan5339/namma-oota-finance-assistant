@@ -1,0 +1,5 @@
+Account,Bank,Branch,Account no,IFSC,Type,Used for,Opening balance 1 Sep 2026
+Main operating account,HDFC Bank,"Koramangala, Bengaluru",XXXXXXXX4521,HDFC0XXXXXX,Current account,"All collections (UPI, card, cash deposits, Swiggy, Zomato, catering) and all payments (vendors, rent, salaries, GST, power)",4500000
+UPI / QR collections,via Paytm for Business,,,,Payment gateway,"UPI settles to main account next day, one credit per outlet MID",
+Card machines,HDFC Bank POS,,,,Card acquiring,"Card sales settle next day, net of merchant fee (MDR), one credit per outlet MID",
+Outlet cash,Cash counter,Each outlet,,,Cash in hand,Cashiers pay small purchases from the counter and deposit the rest every 2-3 days,

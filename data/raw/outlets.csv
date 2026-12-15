@@ -1,0 +1,10 @@
+Outlet code,Outlet,Address,Format,Seats,Swiggy restaurant ID,Zomato restaurant ID,UPI MID,Card MID,Outlet manager,Cashiers,POS
+BLR01,Koramangala,"80 Ft Road, Koramangala 5th Block, Bengaluru",Casual dining,90,412305,18904103,PTM7710400,38800120,Prakash Shetty,"Manju, Lokesh",Petpooja
+BLR02,Indiranagar,"100 Ft Road, Indiranagar, Bengaluru",Casual dining,85,412342,18904314,PTM7710413,38800127,Anitha Rao,"Asif, Pooja",Petpooja
+BLR03,HSR Layout,"27th Main, HSR Layout Sector 1, Bengaluru",QSR,40,412379,18904525,PTM7710426,38800134,Mohammed Irfan,"Naveen, Shilpa",Petpooja
+BLR04,Whitefield,"ITPL Main Road, Whitefield, Bengaluru",QSR,45,412416,18904736,PTM7710439,38800141,Deepa Kulkarni,"Rakesh, Divya",Petpooja
+BLR05,Jayanagar,"11th Main, Jayanagar 4th Block, Bengaluru",Casual dining,70,412453,18904947,PTM7710452,38800148,Suresh Gowda,"Girish, Sowmya",Petpooja
+BLR06,JP Nagar,"15th Cross, JP Nagar 6th Phase, Bengaluru",QSR,35,412490,18905158,PTM7710465,38800155,Kavitha N,"Harish, Bhavya",Petpooja
+BLR07,Malleshwaram,"Sampige Road, Malleshwaram, Bengaluru",QSR,38,412527,18905369,PTM7710478,38800162,Ravi Hegde,"Ramesh, Nandini",Petpooja
+BLR08,Electronic City,"Neeladri Road, Electronic City Phase 1, Bengaluru",Takeaway + delivery,12,412564,18905580,PTM7710491,38800169,Joseph Thomas,"Santosh, Ayesha",Petpooja
+CK,Central Kitchen,"Plot 41, Bommasandra Industrial Area, Bengaluru",Central kitchen + staff canteen,,,,,,Venkat Rao,,

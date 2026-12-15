@@ -1,0 +1,219 @@
+Date,Outlet,Item,Paid to,Amount,Bill available,Paid by (cashier)
+01-Sep-2026,Koramangala,Plumber visit,Local plumber,660,Yes,Lokesh
+03-Sep-2026,Koramangala,Milk packets,Nearby dairy booth,410,No,Lokesh
+08-Sep-2026,BLR01,Printer roll (billing),Stationery shop,670,Yes,Lokesh
+10-Sep-2026,Koramangala,Printer roll (billing),Stationery shop,410,Yes,Lokesh
+12-Sep-2026,Koramangala,Cleaning supplies,Kirana store,410,Yes,Manju
+13-Sep-2026,Koramangala,Milk packets,Nearby dairy booth,690,Yes,Lokesh
+28-Sep-2026,Koramangala,Vegetables top-up,Local market,430,Yes,Manju
+29-Sep-2026,Koramangala,Cleaning supplies,Kirana store,190,No,Manju
+30-Sep-2026,BLR01,Printer roll (billing),Stationery shop,370,Yes,Lokesh
+07-Oct-2026,Koramangala,Vegetables top-up,Local market,1490,Yes,Manju
+11-Oct-2026,Koramangala,Drinking water cans,Water supplier,590,Yes,Lokesh
+15-Oct-2026,Koramangala,"Coriander, curry leaves",Local market,180,Yes,Lokesh
+24-Oct-2026,Koramangala,Plumber visit,Local plumber,1500,Yes,Manju
+25-Oct-2026,Koramangala,Drinking water cans,Water supplier,810,Yes,Lokesh
+28-Oct-2026,Koramangala,Staff tea & snacks,Tea stall,420,Yes,Lokesh
+31-Oct-2026,Koramangala,Tissue rolls,Kirana store,460,Yes,Manju
+02-Nov-2026,Koramangala,Staff tea & snacks,Tea stall,310,No,Lokesh
+05-Nov-2026,BLR01,Lemons,Local market,300,Yes,Lokesh
+06-Nov-2026,Koramangala,"Coriander, curry leaves",Local market,120,Yes,Manju
+11-Nov-2026,Koramangala,Tissue rolls,Kirana store,530,Yes,Manju
+13-Nov-2026,Koramangala,Staff tea & snacks,Tea stall,230,No,Manju
+14-Nov-2026,Koramangala,Vegetables top-up,Local market,1300,Yes,Lokesh
+20-Nov-2026,BLR01,Printer roll (billing),Stationery shop,670,Yes,Manju
+22-Nov-2026,Koramangala,Tissue rolls,Kirana store,460,Yes,Manju
+26-Nov-2026,BLR01,"Coriander, curry leaves",Local market,250,No,Lokesh
+05-Sep-2026,Indiranagar,"Coriander, curry leaves",Local market,200,Yes,Asif
+07-Sep-2026,Indiranagar,Lemons,Local market,280,Yes,Asif
+09-Sep-2026,Indiranagar,Ice,Ice vendor,290,Yes,Asif
+10-Sep-2026,BLR02,Printer roll (billing),Stationery shop,300,Yes,Pooja
+11-Sep-2026,Indiranagar,"Coriander, curry leaves",Local market,340,No,Pooja
+18-Sep-2026,Indiranagar,Cleaning supplies,Kirana store,560,No,Pooja
+23-Sep-2026,Indiranagar,"Coriander, curry leaves",Local market,320,Yes,Pooja
+25-Sep-2026,Indiranagar,Milk packets,Nearby dairy booth,620,Yes,Pooja
+27-Sep-2026,Indiranagar,Cleaning supplies,Kirana store,310,No,Pooja
+01-Oct-2026,Indiranagar,Milk packets,Nearby dairy booth,220,Yes,Pooja
+02-Oct-2026,Indiranagar,"Coriander, curry leaves",Local market,360,Yes,Asif
+03-Oct-2026,BLR02,Ice,Ice vendor,150,No,Asif
+05-Oct-2026,Indiranagar,Tissue rolls,Kirana store,600,Yes,Pooja
+09-Oct-2026,BLR02,Staff tea & snacks,Tea stall,270,No,Asif
+13-Oct-2026,BLR02,Staff tea & snacks,Tea stall,330,Yes,Asif
+16-Oct-2026,Indiranagar,Printer roll (billing),Stationery shop,290,Yes,Pooja
+21-Oct-2026,Indiranagar,Plumber visit,Local plumber,1190,Yes,Asif
+22-Oct-2026,BLR02,Auto fare - stock pickup,,170,No,Pooja
+26-Oct-2026,BLR02,Vegetables top-up,Local market,1170,No,Asif
+28-Oct-2026,Indiranagar,Staff tea & snacks,Tea stall,240,Yes,Asif
+02-Nov-2026,Indiranagar,Lemons,Local market,110,Yes,Pooja
+04-Nov-2026,Indiranagar,Lemons,Local market,300,Yes,Pooja
+07-Nov-2026,Indiranagar,Lemons,Local market,200,Yes,Asif
+08-Nov-2026,Indiranagar,Lemons,Local market,450,No,Asif
+09-Nov-2026,Indiranagar,"Coriander, curry leaves",Local market,160,No,Asif
+10-Nov-2026,Indiranagar,Plumber visit,Local plumber,750,No,Pooja
+15-Nov-2026,Indiranagar,Ice,Ice vendor,230,No,Pooja
+17-Nov-2026,Indiranagar,Printer roll (billing),Stationery shop,470,No,Pooja
+18-Nov-2026,Indiranagar,Cleaning supplies,Kirana store,660,Yes,Asif
+19-Nov-2026,Indiranagar,Lemons,Local market,360,Yes,Pooja
+24-Nov-2026,Indiranagar,Auto fare - stock pickup,,170,No,Asif
+26-Nov-2026,Indiranagar,Cleaning supplies,Kirana store,760,Yes,Asif
+02-Sep-2026,HSR Layout,Plumber visit,Local plumber,1260,Yes,Shilpa
+03-Sep-2026,HSR Layout,"Coriander, curry leaves",Local market,160,Yes,Naveen
+05-Sep-2026,HSR Layout,Tissue rolls,Kirana store,400,No,Shilpa
+07-Sep-2026,HSR Layout,Plumber visit,Local plumber,1220,Yes,Naveen
+10-Sep-2026,HSR Layout,Milk packets,Nearby dairy booth,750,Yes,Shilpa
+11-Sep-2026,BLR03,Plumber visit,Local plumber,470,Yes,Shilpa
+12-Sep-2026,HSR Layout,Printer roll (billing),Stationery shop,260,Yes,Shilpa
+13-Sep-2026,HSR Layout,Lemons,Local market,150,Yes,Naveen
+18-Sep-2026,HSR Layout,Plumber visit,Local plumber,460,Yes,Shilpa
+22-Sep-2026,HSR Layout,Drinking water cans,Water supplier,570,Yes,Naveen
+25-Sep-2026,HSR Layout,Tissue rolls,Kirana store,260,Yes,Shilpa
+28-Sep-2026,HSR Layout,Drinking water cans,Water supplier,430,No,Naveen
+30-Sep-2026,HSR Layout,Auto fare - stock pickup,,290,Yes,Naveen
+01-Oct-2026,HSR Layout,"Coriander, curry leaves",Local market,310,No,Naveen
+02-Oct-2026,HSR Layout,Cleaning supplies,Kirana store,660,No,Shilpa
+04-Oct-2026,HSR Layout,Milk packets,Nearby dairy booth,710,Yes,Naveen
+05-Oct-2026,BLR03,Tissue rolls,Kirana store,240,Yes,Shilpa
+13-Oct-2026,HSR Layout,Milk packets,Nearby dairy booth,880,No,Shilpa
+18-Oct-2026,HSR Layout,Ice,Ice vendor,310,Yes,Naveen
+24-Oct-2026,HSR Layout,Milk packets,Nearby dairy booth,600,Yes,Shilpa
+25-Oct-2026,HSR Layout,Milk packets,Nearby dairy booth,380,Yes,Naveen
+27-Oct-2026,HSR Layout,Vegetables top-up,Local market,1630,Yes,Shilpa
+28-Oct-2026,HSR Layout,Vegetables top-up,Local market,1180,Yes,Shilpa
+03-Nov-2026,HSR Layout,Milk packets,Nearby dairy booth,470,Yes,Naveen
+04-Nov-2026,HSR Layout,Drinking water cans,Water supplier,350,Yes,Shilpa
+07-Nov-2026,HSR Layout,Drinking water cans,Water supplier,750,Yes,Naveen
+13-Nov-2026,HSR Layout,"Coriander, curry leaves",Local market,390,No,Shilpa
+19-Nov-2026,HSR Layout,Cleaning supplies,Kirana store,270,Yes,Naveen
+20-Nov-2026,HSR Layout,Ice,Ice vendor,370,Yes,Shilpa
+24-Nov-2026,HSR Layout,Auto fare - stock pickup,,150,Yes,Shilpa
+25-Nov-2026,HSR Layout,Cleaning supplies,Kirana store,780,No,Shilpa
+26-Nov-2026,HSR Layout,Plumber visit,Local plumber,1180,No,Naveen
+01-Sep-2026,Whitefield,Ice,Ice vendor,450,Yes,Divya
+06-Sep-2026,Whitefield,Cleaning supplies,Kirana store,750,Yes,Divya
+07-Sep-2026,Whitefield,Cleaning supplies,Kirana store,580,Yes,Rakesh
+09-Sep-2026,Whitefield,Ice,Ice vendor,220,Yes,Divya
+13-Sep-2026,Whitefield,Ice,Ice vendor,460,Yes,Rakesh
+20-Sep-2026,Whitefield,Ice,Ice vendor,310,Yes,Divya
+24-Sep-2026,Whitefield,Vegetables top-up,Local market,700,Yes,Divya
+25-Sep-2026,BLR04,Ice,Ice vendor,560,No,Divya
+01-Oct-2026,Whitefield,Tissue rolls,Kirana store,570,Yes,Divya
+02-Oct-2026,Whitefield,Printer roll (billing),Stationery shop,500,Yes,Rakesh
+07-Oct-2026,Whitefield,Staff tea & snacks,Tea stall,350,No,Rakesh
+08-Oct-2026,Whitefield,Auto fare - stock pickup,,90,Yes,Rakesh
+12-Oct-2026,BLR04,Lemons,Local market,190,Yes,Rakesh
+14-Oct-2026,Whitefield,Cleaning supplies,Kirana store,280,Yes,Divya
+20-Oct-2026,Whitefield,Auto fare - stock pickup,,340,Yes,Rakesh
+25-Oct-2026,Whitefield,"Coriander, curry leaves",Local market,320,Yes,Divya
+27-Oct-2026,Whitefield,Drinking water cans,Water supplier,830,Yes,Divya
+30-Oct-2026,Whitefield,Vegetables top-up,Local market,1520,Yes,Rakesh
+31-Oct-2026,BLR04,Milk packets,Nearby dairy booth,750,Yes,Divya
+10-Nov-2026,Whitefield,Plumber visit,Local plumber,920,No,Divya
+11-Nov-2026,Whitefield,Ice,Ice vendor,180,No,Divya
+19-Nov-2026,Whitefield,Plumber visit,Local plumber,1250,Yes,Divya
+21-Nov-2026,Whitefield,Printer roll (billing),Stationery shop,540,No,Divya
+22-Nov-2026,Whitefield,Cleaning supplies,Kirana store,490,Yes,Divya
+07-Sep-2026,Jayanagar,Plumber visit,Local plumber,1050,Yes,Girish
+13-Sep-2026,Jayanagar,Printer roll (billing),Stationery shop,470,No,Sowmya
+16-Sep-2026,Jayanagar,Tissue rolls,Kirana store,550,Yes,Sowmya
+27-Sep-2026,Jayanagar,Ice,Ice vendor,550,Yes,Sowmya
+30-Sep-2026,Jayanagar,"Coriander, curry leaves",Local market,220,Yes,Sowmya
+09-Oct-2026,Jayanagar,Staff tea & snacks,Tea stall,260,Yes,Sowmya
+12-Oct-2026,Jayanagar,Ice,Ice vendor,460,Yes,Sowmya
+14-Oct-2026,Jayanagar,Drinking water cans,Water supplier,560,Yes,Girish
+18-Oct-2026,Jayanagar,Cleaning supplies,Kirana store,860,Yes,Sowmya
+19-Oct-2026,Jayanagar,"Coriander, curry leaves",Local market,290,Yes,Girish
+23-Oct-2026,Jayanagar,Vegetables top-up,Local market,1400,Yes,Sowmya
+25-Oct-2026,Jayanagar,Vegetables top-up,Local market,400,No,Girish
+27-Oct-2026,Jayanagar,Milk packets,Nearby dairy booth,670,Yes,Sowmya
+29-Oct-2026,Jayanagar,Vegetables top-up,Local market,1320,No,Girish
+02-Nov-2026,BLR05,Plumber visit,Local plumber,600,Yes,Sowmya
+05-Nov-2026,Jayanagar,Vegetables top-up,Local market,750,No,Girish
+07-Nov-2026,Jayanagar,Ice,Ice vendor,270,Yes,Sowmya
+09-Nov-2026,Jayanagar,Cleaning supplies,Kirana store,640,No,Girish
+12-Nov-2026,Jayanagar,"Coriander, curry leaves",Local market,250,No,Sowmya
+18-Nov-2026,Jayanagar,Printer roll (billing),Stationery shop,440,Yes,Girish
+19-Nov-2026,Jayanagar,Lemons,Local market,250,Yes,Girish
+24-Nov-2026,Jayanagar,"Coriander, curry leaves",Local market,130,No,Girish
+25-Nov-2026,Jayanagar,Lemons,Local market,140,No,Sowmya
+29-Nov-2026,Jayanagar,Printer roll (billing),Stationery shop,640,Yes,Girish
+02-Sep-2026,JP Nagar,Tissue rolls,Kirana store,560,Yes,Bhavya
+04-Sep-2026,BLR06,Printer roll (billing),Stationery shop,260,Yes,Harish
+07-Sep-2026,JP Nagar,Lemons,Local market,350,Yes,Bhavya
+08-Sep-2026,JP Nagar,Cleaning supplies,Kirana store,280,Yes,Harish
+10-Sep-2026,JP Nagar,Cleaning supplies,Kirana store,670,Yes,Harish
+18-Sep-2026,JP Nagar,Staff tea & snacks,Tea stall,420,Yes,Harish
+21-Sep-2026,JP Nagar,Cleaning supplies,Kirana store,230,Yes,Harish
+25-Sep-2026,JP Nagar,Ice,Ice vendor,310,No,Bhavya
+27-Sep-2026,JP Nagar,Tissue rolls,Kirana store,560,Yes,Bhavya
+28-Sep-2026,JP Nagar,Tissue rolls,Kirana store,430,Yes,Bhavya
+04-Oct-2026,JP Nagar,Milk packets,Nearby dairy booth,230,Yes,Harish
+05-Oct-2026,BLR06,Drinking water cans,Water supplier,590,Yes,Bhavya
+06-Oct-2026,JP Nagar,Vegetables top-up,Local market,1340,Yes,Bhavya
+23-Oct-2026,JP Nagar,Tissue rolls,Kirana store,220,Yes,Bhavya
+25-Oct-2026,JP Nagar,Ice,Ice vendor,180,Yes,Harish
+26-Oct-2026,JP Nagar,Lemons,Local market,340,Yes,Harish
+27-Oct-2026,JP Nagar,Lemons,Local market,380,Yes,Harish
+29-Oct-2026,JP Nagar,"Coriander, curry leaves",Local market,330,Yes,Harish
+31-Oct-2026,JP Nagar,Printer roll (billing),Stationery shop,360,Yes,Bhavya
+01-Nov-2026,JP Nagar,Milk packets,Nearby dairy booth,740,No,Bhavya
+05-Nov-2026,JP Nagar,Vegetables top-up,Local market,1490,Yes,Harish
+10-Nov-2026,JP Nagar,Vegetables top-up,Local market,1070,No,Bhavya
+13-Nov-2026,JP Nagar,Staff tea & snacks,Tea stall,400,Yes,Harish
+26-Nov-2026,JP Nagar,Cleaning supplies,Kirana store,260,No,Bhavya
+29-Nov-2026,JP Nagar,Vegetables top-up,Local market,540,No,Bhavya
+30-Nov-2026,JP Nagar,Ice,Ice vendor,350,Yes,Harish
+01-Sep-2026,Malleshwaram,"Coriander, curry leaves",Local market,360,Yes,Ramesh
+08-Sep-2026,Malleshwaram,Plumber visit,Local plumber,1090,Yes,Ramesh
+10-Sep-2026,Malleshwaram,Tissue rolls,Kirana store,560,Yes,Ramesh
+13-Sep-2026,Malleshwaram,Plumber visit,Local plumber,630,Yes,Nandini
+14-Sep-2026,Malleshwaram,"Coriander, curry leaves",Local market,350,Yes,Ramesh
+17-Sep-2026,Malleshwaram,Cleaning supplies,Kirana store,890,No,Ramesh
+19-Sep-2026,Malleshwaram,"Coriander, curry leaves",Local market,400,No,Nandini
+26-Sep-2026,Malleshwaram,Tissue rolls,Kirana store,420,Yes,Nandini
+04-Oct-2026,Malleshwaram,Tissue rolls,Kirana store,730,Yes,Nandini
+05-Oct-2026,Malleshwaram,Printer roll (billing),Stationery shop,650,Yes,Ramesh
+06-Oct-2026,Malleshwaram,Cleaning supplies,Kirana store,230,Yes,Nandini
+09-Oct-2026,Malleshwaram,Auto fare - stock pickup,,270,Yes,Ramesh
+10-Oct-2026,Malleshwaram,Ice,Ice vendor,280,Yes,Nandini
+13-Oct-2026,Malleshwaram,Plumber visit,Local plumber,950,No,Ramesh
+15-Oct-2026,Malleshwaram,Plumber visit,Local plumber,900,Yes,Ramesh
+20-Oct-2026,BLR07,Printer roll (billing),Stationery shop,420,Yes,Nandini
+21-Oct-2026,BLR07,"Coriander, curry leaves",Local market,390,No,Ramesh
+25-Oct-2026,Malleshwaram,"Coriander, curry leaves",Local market,180,Yes,Nandini
+27-Oct-2026,Malleshwaram,Drinking water cans,Water supplier,350,Yes,Ramesh
+29-Oct-2026,BLR07,Cleaning supplies,Kirana store,290,No,Nandini
+31-Oct-2026,Malleshwaram,"Coriander, curry leaves",Local market,150,Yes,Nandini
+03-Nov-2026,Malleshwaram,Drinking water cans,Water supplier,380,Yes,Ramesh
+09-Nov-2026,Malleshwaram,Plumber visit,Local plumber,590,Yes,Ramesh
+10-Nov-2026,Malleshwaram,Staff tea & snacks,Tea stall,340,Yes,Nandini
+15-Nov-2026,Malleshwaram,Cleaning supplies,Kirana store,420,Yes,Ramesh
+19-Nov-2026,Malleshwaram,Drinking water cans,Water supplier,870,Yes,Nandini
+27-Nov-2026,Malleshwaram,Vegetables top-up,Local market,400,No,Nandini
+02-Sep-2026,Electronic City,Ice,Ice vendor,500,Yes,Santosh
+08-Sep-2026,Electronic City,Cleaning supplies,Kirana store,780,No,Santosh
+11-Sep-2026,BLR08,Auto fare - stock pickup,,170,No,Santosh
+13-Sep-2026,Electronic City,Ice,Ice vendor,260,No,Ayesha
+15-Sep-2026,Electronic City,Vegetables top-up,Local market,650,Yes,Ayesha
+16-Sep-2026,Electronic City,Tissue rolls,Kirana store,490,Yes,Santosh
+17-Sep-2026,Electronic City,Staff tea & snacks,Tea stall,300,Yes,Ayesha
+19-Sep-2026,Electronic City,Cleaning supplies,Kirana store,310,Yes,Ayesha
+21-Sep-2026,Electronic City,Plumber visit,Local plumber,1010,Yes,Santosh
+26-Sep-2026,Electronic City,Ice,Ice vendor,170,Yes,Ayesha
+27-Sep-2026,Electronic City,Lemons,Local market,200,Yes,Santosh
+05-Oct-2026,Electronic City,Drinking water cans,Water supplier,770,Yes,Ayesha
+06-Oct-2026,Electronic City,Printer roll (billing),Stationery shop,420,Yes,Santosh
+10-Oct-2026,Electronic City,"Coriander, curry leaves",Local market,190,Yes,Santosh
+14-Oct-2026,Electronic City,Vegetables top-up,Local market,1200,Yes,Ayesha
+15-Oct-2026,Electronic City,Cleaning supplies,Kirana store,570,No,Ayesha
+18-Oct-2026,BLR08,Cleaning supplies,Kirana store,270,No,Ayesha
+27-Oct-2026,Electronic City,Tissue rolls,Kirana store,320,Yes,Ayesha
+29-Oct-2026,Electronic City,Auto fare - stock pickup,,210,Yes,Ayesha
+31-Oct-2026,Electronic City,Plumber visit,Local plumber,750,Yes,Ayesha
+03-Nov-2026,Electronic City,Auto fare - stock pickup,,220,Yes,Ayesha
+07-Nov-2026,Electronic City,Milk packets,Nearby dairy booth,410,Yes,Santosh
+09-Nov-2026,Electronic City,Drinking water cans,Water supplier,790,No,Santosh
+13-Nov-2026,Electronic City,Auto fare - stock pickup,,340,Yes,Ayesha
+17-Nov-2026,Electronic City,Tissue rolls,Kirana store,580,Yes,Ayesha
+20-Nov-2026,Electronic City,Lemons,Local market,430,No,Ayesha
+21-Nov-2026,Electronic City,Milk packets,Nearby dairy booth,510,Yes,Santosh
+23-Nov-2026,Electronic City,Cleaning supplies,Kirana store,270,Yes,Ayesha

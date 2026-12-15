@@ -1,0 +1,151 @@
+Vendor invoice no,Invoice date,Vendor ID,Vendor name (as on bill),Vendor GSTIN,Bill to,Category,Description,Taxable value,GST rate,CGST,SGST,IGST,Invoice total,Due date,Amount paid,Balance due,Payment status,Payment ref
+OS/26-27/113,01-Sep-2026,V008,Om Sai Engineering Services,29MSCWB4932H1Z1,Whitefield,Equipment & Maintenance,Exhaust hood cleaning,54300,0.18,4887,4887,0,64074,01-Oct-2026,64074,0,Paid,N26100900881
+SK0002,01-Sep-2026,V021,Sri Krishna Fresh Veg Suppliers Traders,,HSR Layout,Vegetables & Fruits,Mixed vegetables - weekly,78610,0,0,0,0,78610,08-Sep-2026,78610,0,Paid,
+SL/26-27/127,01-09-2026,V028,Sri Lakshmi Engineering Services,29DFMFR3776N1Z4,Malleshwaram,Equipment & Maintenance,Burner servicing,40530,0.18,3647.7,3647.7,0,47825.399999999994,08-Sep-2026,47825.4,-7.275957614183426e-12,Paid,I26092502851
+527,01-Sep-2026,V037,Shree Balaji,29BYSSL7920J1Z4,Whitefield,Cleaning & Housekeeping,"Floor cleaner, dishwash",21780,0.18,1960.2,1960.2,0,25700.4,08-Sep-2026,25700.4,0,Paid,N26092503786
+530,02-Sep-2026,V007,Srinivasa Cleaning Supplies & Sons,29CSWAP6803B1Z3,Malleshwaram,Cleaning & Housekeeping,"Floor cleaner, dishwash",10440,0.18,939.6,939.6,0,12319.2,02-Sep-2026,8000,4319.200000000001,Part paid,N26091100783
+INV-2106,02-Sep-2026,V016,Ashirwad Gas Agencies Pvt Ltd,29AZACP1211X1ZF,Koramangala,LPG / Fuel,Commercial LPG cylinders 19 kg,55450,0.18,4990.5,4990.5,0,65431,02-Sep-2026,65431,0,Paid,I26091101660
+536,02/09/26,V029,Srinivasa Beverages Co.,29MKBPK6297H1ZB,HSR Layout,Beverages,Tea & coffee powder,78010,0.18,7020.9,7020.9,0,92051.8,02-Sep-2026,61000,31051.79999999999,Part paid,N26091102959
+539,03-09-2026,V002,Basaveshwara Dairy Agencies Co.,29ZTMXM1068F1Z4,Malleshwaram,Dairy,Curd & paneer,49290,0.05,1232.25,1232.25,0,51754.5,18-Oct-2026,51754.5,0,Paid,N26102300232
+SL0009,03-Sep-2026,V006,Shri Laxmi Fuel Services Pvt Ltd,29ETMLD8004D1Z6,Koramangala,LPG / Fuel,Commercial LPG cylinders 19 kg,51660,0.18,4649.4,4649.4,0,60958.8,03-Sep-2026,60958.8,0,Paid,N26091800611
+GV/26-27/176,04-Sep-2026,V035,Green Valley Plastics Traders,29JAJTN8757B1Z6,Jayanagar,Packaging,Foil & cling wrap,36010,0.18,3240.9,3240.9,0,42491.8,19-Oct-2026,42491.8,0,Paid,
+AB0011,04 Sep 2026,V040,Amma Bakers & Sons,,Electronic City,Bakery,Buns & bread,20810,0.05,520.25,520.25,0,21850.5,04-Sep-2026,21850.5,0,Paid,N26091804066
+INV-2184,04-Sep-2026,V041,Kaveri Fruits & Vegetables Enterprises,,Jayanagar,Vegetables & Fruits,Greens & herbs,75180,0,0,0,0,75180,19-Sep-2026,75180,0,Paid,N26100204157
+SP0013,05-Sep-2026,V015,SRINIVASA PAPER PRODUCTS,33KHFXY5369H1ZE,HSR Layout,Packaging,Paper bags & cutlery,42060,0.18,0,0,7570.8,49630.8,05-Oct-2026,49630.8,0,Paid,
+SB/26-27/204,05-Sep-2026,V030,Shree Balaji Bakery Supplies Traders,33NEGPC3770S1Z8,JP Nagar,Bakery,Buns & bread,20040,0.05,0,0,1002,21042,05-Oct-2026,21042,0,Paid,I26101603053
+INV-2223,05 Sep 2026,V042,Tirumala Dairy Agencies,29DBPKE8034F1Z3,Koramangala,Dairy,Curd & paneer,43010,0.05,1075.25,1075.25,0,45160.5,12-Sep-2026,45160.5,0,Paid,N26091804220
+SK0016,06/09/26,V021,Sri Krishna Fresh Veg Suppliers Traders,,Central Kitchen - Bommasandra,Vegetables & Fruits,Fruits for juices,80260,0,0,0,0,80260,13-Sep-2026,80260,0,Paid,N26091802144
+SL0017,06-Sep-2026,V028,Sri Lakshmi,29DFMFR3776N1Z4,Central Kitchen - Bommasandra,Equipment & Maintenance,Burner servicing,29720,0.18,2674.8,2674.8,0,35069.6,13-Sep-2026,0,35069.6,Unpaid,
+GV0018,07-09-2026,V003,Green Valley Poultry Farms Agencies,29HGRGS8519Y1Z2,Indiranagar,Meat & Poultry,Mutton,167020,0,0,0,0,167020,07-Sep-2026,110000,57020,Part paid,N26091800317
+572,07-Sep-2026,V038,Raghavendra Refrigeration Works Traders,29JFTNH4496L1Z1,Malleshwaram,Equipment & Maintenance,Exhaust hood cleaning,17220,0.18,1549.8,1549.8,0,20319.6,07-Oct-2026,20319.6,0,Paid,I26101603887
+RR0020,07 Sep 2026,V044,RAGHAVENDRA RICE TRADERS PVT LTD,29HGWVL2856G1Z2,Central Kitchen - Bommasandra,Groceries & Staples,Rice - Sona Masoori,213410,0.05,5335.25,5335.25,0,224080.5,07-Sep-2026,224080.5,0,Paid,R26091804478
+GV0021,08-Sep-2026,V017,GREEN VALLEY HYGIENE SOLUTIONS ENTERPRISES,29GFPAP9993C1ZB,Koramangala,Cleaning & Housekeeping,"Garbage bags, gloves",9640,0.18,867.6,867.6,0,11375.2,08-Oct-2026,8000,3375.2000000000007,Part paid,
+SG/26-27/260,09-Sep-2026,V005,Shri Ganesh Paper Products Traders,29WVYEB5438U1ZD,Jayanagar,Packaging,Paper bags & cutlery,47920,0.18,4312.8,4312.8,0,56545.600000000006,16-Sep-2026,56545.6,7.275957614183426e-12,Paid,N26092500512
+584,09 Sep 2026,V040,Amma Bakers & Sons,29WKBWR8671R1Z3,Central Kitchen - Bommasandra,Bakery,Buns & bread,24520,0.05,613,613,0,25746,09-Sep-2026,25746,0,Paid,N26091104070
+VR0024,09-Sep-2026,V048,VENKATESHWARA REFRIGERATION WORKS PVT LTD,29MZTXB7695K1ZF,Electronic City,Equipment & Maintenance,Fridge repair,15840,0.18,1425.6,1425.6,0,18691.199999999997,09-Oct-2026,18691.2,-3.637978807091713e-12,Paid,N26101604820
+MF/26-27/281,11-Sep-2026,V001,Manjunatha Fruits & Veg. Enterprises,,Central Kitchen - Bommasandra,Vegetables & Fruits,Mixed vegetables - weekly,23950,0,0,0,0,23950,18-Sep-2026,23950,0,Paid,I26091800193
+INV-2366,11-Sep-2026,V006,Sri Lakshmi Fuel Services Pvt Ltd,29ETMLD8004D1Z6,Malleshwaram,LPG / Fuel,Commercial LPG cylinders 19 kg,49220,0.18,4429.8,4429.8,0,58079.600000000006,11-Sep-2026,0,58079.600000000006,Unpaid,
+BM/26-27/295,12-Sep-2026,V012,Basaveshwara Milk Distributors Agencies,29MVYEK2752M1Z9,Electronic City,Dairy,Milk 500 bags,51100,0.05,1277.5,1277.5,0,53655,19-Sep-2026,53655,0,Paid,N26100201211
+AG/26-27/302,14-Sep-2026,V016,Ashirwad Gas Agencies Pvt Ltd,29AZACP1211X1ZF,Whitefield,LPG / Fuel,Commercial LPG cylinders 19 kg,37260,0.18,3353.4,3353.4,0,43966.8,14-Sep-2026,0,43966.8,Unpaid,
+AB/26-27/309,15-Sep-2026,V039,Annapoorna Beverages Traders,,Koramangala,Beverages,Soft drinks & water,45380,0.18,4084.2,4084.2,0,53548.399999999994,15-Sep-2026,30000,23548.39999999999,Part paid,
+SR/26-27/316,17-Sep-2026,V009,Sri Renuka Beverages Traders,29FJAZN1333J1Z9,JP Nagar,Beverages,Tea & coffee powder,67840,0.18,6105.6,6105.6,0,80051.20000000001,01-Nov-2026,80051.2,1.4551915228366852e-11,Paid,N26110600970
+INV-2431,17-09-2026,V011,Srinivasa Fruits & Veg. Traders,,Staff Canteen (CK),Vegetables & Fruits,Fruits for juices,61250,0,0,0,0,61250,02-Oct-2026,61250,0,Paid,N26100901117
+611,17-Sep-2026,V017,Green Valley,29GFPAP9993C1ZB,Indiranagar,Cleaning & Housekeeping,"Garbage bags, gloves",11080,0.18,997.2,997.2,0,13074.4,17-Oct-2026,13074.4,1.8189894035458565e-12,Paid,I26102301786
+BC0033,17/09/26,V023,Banashankari Chicken Centre Co.,29MAYSF6981R1Z8,Malleshwaram,Meat & Poultry,Mutton,113870,0,0,0,0,113870,24-Sep-2026,113870,0,Paid,N26100902396
+INV-2470,18 Sep 2026,V030,Shree Balaji Bakery Supplies Traders,33NEGPC3770S1Z8,Koramangala,Bakery,Buns & bread,23860,0.05,0,0,1193,25053,18-Oct-2026,10000,15053,Part paid,
+INV-2483,19-Sep-2026,V004,Malnad Oil,29NGHJW7398C1Z9,Staff Canteen (CK),Groceries & Staples,Spices & masala,187330,0.05,4683.25,4683.25,0,196696.5,04-Oct-2026,196696.5,0,Paid,N26101600486
+INV-2496,19-Sep-2026,V020,SRI LAKSHMI BAKERS TRADERS,29URTPH9668D1Z7,Indiranagar,Bakery,Buns & bread,14830,0.05,370.75,370.75,0,15571.5,26-Sep-2026,15571.5,0,Paid,N26100202054
+VR0037,19-09-2026,V048,Venkateshwara Refrigeration Works Pvt Ltd,29MZTXB7695K1ZF,Koramangala,Equipment & Maintenance,Burner servicing,22800,0.18,2052,2052,0,26904,19-Oct-2026,26904,0,Paid,N26103004825
+INV-2522,20-Sep-2026,V013,Hoysala Meat Suppliers Private Limited,29KMXVZ9997V1Z9,Malleshwaram,Meat & Poultry,Eggs (trays),51830,0,0,0,0,51830,20-Oct-2026,51830,0,Paid,
+INV-2535,20-Sep-2026,V037,Shree Balaji Cleaning Supplies Co.,29BYSSL7920J1Z4,JP Nagar,Cleaning & Housekeeping,"Garbage bags, gloves",12820,0.18,1153.8,1153.8,0,15127.6,27-Sep-2026,15127.6,-1.8189894035458565e-12,Paid,N26100903711
+INV-2548,21-Sep-2026,V025,Banashankari Paper Products,29ZSDWR1576R1Z9,Jayanagar,Packaging,Delivery containers,39840,0.18,3585.6,3585.6,0,47011.2,21-Sep-2026,28000,19011.199999999997,Part paid,I26100202567
+AB/26-27/393,21-Sep-2026,V039,Annapoorna Beverages,29LLSLR2009H1Z3,Electronic City,Beverages,Soft drinks & water,63010,0.18,5670.9,5670.9,0,74351.79999999999,21-Sep-2026,74351.8,-1.4551915228366852e-11,Paid,N26092503910
+INV-2574,22-Sep-2026,V014,Ashirwad Oil Mills & Sons,29WLFXR3497S1Z5,Central Kitchen - Bommasandra,Groceries & Staples,Dals & pulses,270180,0.05,6754.5,6754.5,0,283689,06-Nov-2026,283689,0,Paid,R26111301478
+SL/26-27/407,22-Sep-2026,V033,Sri Lakshmi Poultry Farms Traders,,Jayanagar,Meat & Poultry,Mutton,93450,0,0,0,0,93450,22-Oct-2026,41000,52450,Part paid,N26103003395
+OS/26-27/414,22-Sep-2026,V034,Om Sai Wholesale Traders Agencies,29SSHVJ5043A1Z4,Central Kitchen - Bommasandra,Groceries & Staples,Spices & masala,213030,0.05,5325.75,5325.75,0,223681.5,29-Sep-2026,223681.5,0,Paid,R26100903474
+650,22-Sep-2026,V050,SRI KRISHNA BAKERS & SONS,33HKHPJ2041G1Z9,Jayanagar,Bakery,Buns & bread,27160,0.05,0,0,1358,28518,22-Oct-2026,0,28518,Unpaid,
+SC/26-27/428,24/09/26,V007,Srinivasa Cleaning Supplies and Sons,29CSWAP6803B1Z3,Central Kitchen - Bommasandra,Cleaning & Housekeeping,"Floor cleaner, dishwash",7940,0.18,714.6,714.6,0,9369.2,24-Sep-2026,5000,4369.200000000001,Part paid,N26100900791
+INV-2639,25-Sep-2026,V029,Srinivasa Beverages Co.,,Koramangala,Beverages,Soft drinks & water,74430,0.18,6698.7,6698.7,0,87827.4,25-Sep-2026,87827.4,0,Paid,N26100902995
+659,26-Sep-2026,V036,Vinayaka Fuel Services,29WFZEN7173W1ZD,Whitefield,LPG / Fuel,Commercial LPG cylinders 19 kg,26280,0.18,2365.2,2365.2,0,31010.4,11-Oct-2026,31010.4,0,Paid,
+VF0049,26-Sep-2026,V036,Vinayaka Fuel Services,29WFZEN7173W1ZD,Malleshwaram,LPG / Fuel,Commercial LPG cylinders 19 kg,34640,0.18,3117.6,3117.6,0,40875.2,11-Oct-2026,26000,14875.199999999995,Part paid,N26101603622
+665,27-Sep-2026,V031,Sai Durga Vegetables Private Limited,29RDLNZ7651A1ZG,Staff Canteen (CK),Vegetables & Fruits,Greens & herbs,38060,0,0,0,0,38060,27-Sep-2026,38060,0,Paid,N26100203184
+SL0051,27-Sep-2026,V033,SRI LAKSHMI POULTRY FARMS TRADERS,,Central Kitchen - Bommasandra,Meat & Poultry,Mutton,43460,0,0,0,0,43460,27-Oct-2026,43460,0,Paid,I26110603371
+HM0052,28-Sep-2026,V013,Hoysala Meat,29KMXVZ9997V1Z9,Koramangala,Meat & Poultry,Eggs (trays),122370,0,0,0,0,122370,28-Oct-2026,122370,0,Paid,I26103001388
+BC0053,29-Sep-2026,V019,BANASHANKARI COLD DRINKS AGENCIES TRADERS,33SMHZK9893P1Z0,Malleshwaram,Beverages,Tea & coffee powder,50970,0.18,0,0,9174.6,60144.6,06-Oct-2026,60144.6,0,Paid,N26101601970
+SL0054,29-Sep-2026,V020,SRI LAKSHMI BAKERS TRADERS,29URTPH9668D1Z7,Malleshwaram,Bakery,Buns & bread,24980,0.05,624.5,624.5,0,26229,06-Oct-2026,0,26229,Unpaid,
+INV-2743,30-Sep-2026,V015,Srinivasa Paper Products,33KHFXY5369H1ZE,Central Kitchen - Bommasandra,Packaging,Paper bags & cutlery,39340,0.18,0,0,7081.2,46421.2,30-Oct-2026,46421.2,0,Paid,N26111301527
+INV-2756,30-Sep-2026,V015,Srinivasa Paper Products,33KHFXY5369H1ZE,Indiranagar,Packaging,Paper bags & cutlery,46510,0.18,0,0,8371.8,54881.8,30-Oct-2026,0,54881.8,Unpaid,
+INV-2769,30-Sep-2026,V024,VINAYAKA PROVISION STORES AGENCIES,29JSUDB7442H1Z8,Central Kitchen - Bommasandra,Groceries & Staples,"Atta, maida, rava",182270,0.05,4556.75,4556.75,0,191383.5,07-Oct-2026,191383.5,0,Paid,N26100902413
+SC/26-27/512,01-Oct-2026,V007,Srinivasa Cleaning Supplies & Sons,29CSWAP6803B1Z3,Central Kitchen - Bommasandra,Cleaning & Housekeeping,"Garbage bags, gloves",17870,0.18,1608.3,1608.3,0,21086.6,01-Oct-2026,21086.6,0,Paid,N26100200748
+692,01-10-2026,V041,Kaveri Fruits,29URHXL5383S1Z6,Whitefield,Vegetables & Fruits,Mixed vegetables - weekly,72430,0,0,0,0,72430,16-Oct-2026,72430,0,Paid,I26103004115
+SG0060,02 Oct 2026,V005,Sri Ganesh Paper Products Traders,,Malleshwaram,Packaging,Delivery containers,29100,0.18,2619,2619,0,34338,09-Oct-2026,34338,0,Paid,N26101600554
+698,02 Oct 2026,V009,Sri Renuka Beverages Traders,29FJAZN1333J1Z9,JP Nagar,Beverages,Soft drinks & water,60580,0.18,5452.2,5452.2,0,71484.4,16-Nov-2026,71484.4,0,Paid,N26112700918
+BM/26-27/540,02-Oct-2026,V012,Basaveshwara Milk Distributors Agencies,29MVYEK2752M1Z9,Central Kitchen - Bommasandra,Dairy,Cream & cheese,131300,0.05,3282.5,3282.5,0,137865,09-Oct-2026,137865,0,Paid,I26102301276
+SB0063,02-Oct-2026,V032,Shree Balaji Milk Distributors Traders,,Central Kitchen - Bommasandra,Dairy,Butter & ghee,116310,0.05,2907.75,2907.75,0,122125.5,17-Oct-2026,122125.5,0,Paid,N26103003243
+INV-2860,03-Oct-2026,V026,Basaveshwara Gas Agencies Agencies,33NJKRS6840Z1ZH,Malleshwaram,LPG / Fuel,Commercial LPG cylinders 19 kg,48490,0.18,0,0,8728.2,57218.2,03-Oct-2026,57218.2,0,Paid,N26101602662
+BC0065,04-Oct-2026,V019,Banashankari Cold Drinks Agencies Traders,33SMHZK9893P1Z0,Electronic City,Beverages,Tea & coffee powder,24450,0.18,0,0,4401,28851,11-Oct-2026,28851,0,Paid,N26102301935
+SB/26-27/568,05-Oct-2026,V037,Shree Balaji Cleaning Supplies Co.,29BYSSL7920J1Z4,Electronic City,Cleaning & Housekeeping,"Floor cleaner, dishwash",7150,0.18,643.5,643.5,0,8437,12-Oct-2026,8437,0,Paid,I26101603799
+716,06-Oct-2026,V006,Sri Lakshmi Fuel Services Private Limited,29ETMLD8004D1Z6,HSR Layout,LPG / Fuel,Commercial LPG cylinders 19 kg,59270,0.18,5334.3,5334.3,0,69938.6,06-Oct-2026,36000,33938.600000000006,Part paid,N26102300685
+BG/26-27/582,06-Oct-2026,V026,Basaveshwara Gas Agencies Agencies,33NJKRS6840Z1ZH,HSR Layout,LPG / Fuel,Commercial LPG cylinders 19 kg,48770,0.18,0,0,8778.6,57548.6,06-Oct-2026,57548.6,0,Paid,I26100902678
+GV/26-27/589,06-Oct-2026,V046,Green Valley Gas Agencies Agencies,,Electronic City,LPG / Fuel,Commercial LPG cylinders 19 kg,59030,0.18,0,0,10625.4,69655.4,13-Oct-2026,69655.4,0,Paid,N26103004623
+SC/26-27/596,08-Oct-2026,V027,Srinivasa Cleaning,29BFBNW7824W1ZH,Malleshwaram,Cleaning & Housekeeping,"Garbage bags, gloves",24130,0.18,2171.7,2171.7,0,28473.4,07-Nov-2026,28473.4,0,Paid,I26111302729
+INV-2951,08 Oct 2026,V027,Srinivasa Cleaning Supplies Pvt Ltd,29BFBNW7824W1ZH,Malleshwaram,Cleaning & Housekeeping,"Garbage bags, gloves",18260,0.18,1643.4,1643.4,0,21546.800000000003,07-Nov-2026,0,21546.800000000003,Unpaid,
+INV-2964,09-Oct-2026,V024,VINAYAKA PROVISION STORES AGENCIES,,Central Kitchen - Bommasandra,Groceries & Staples,Cooking oil tins,240020,0.05,6000.5,6000.5,0,252021,16-Oct-2026,252021,0,Paid,R26103002467
+DR/26-27/617,10-Oct-2026,V018,Deccan Refrigeration Works Co.,33LDVFU8768A1ZH,Electronic City,Equipment & Maintenance,AMC - cold room,26530,0.18,0,0,4775.4,31305.4,24-Nov-2026,31305.4,0,Paid,N26112701838
+INV-2990,10-Oct-2026,V043,Amma Meat Suppliers Pvt Ltd,,Central Kitchen - Bommasandra,Meat & Poultry,Boneless chicken,152550,0,0,0,0,152550,09-Nov-2026,152550,0,Paid,N26111304329
+SF/26-27/631,11-Oct-2026,V011,Srinivasa Fruits & Vegetables Traders,,Koramangala,Vegetables & Fruits,Greens & herbs,63580,0,0,0,0,63580,26-Oct-2026,63580,0,Paid,N26110601116
+DR0076,12-Oct-2026,V018,Deccan Refrigeration Works Co.,33LDVFU8768A1ZH,Malleshwaram,Equipment & Maintenance,Burner servicing,41010,0.18,0,0,7381.8,48391.8,26-Nov-2026,0,48391.8,Unpaid,
+NB0077,13 Oct 2026,V010,Navaratna Bakers Pvt Ltd,29JYAYS3470Y1ZH,Koramangala,Bakery,Buns & bread,11960,0.05,299,299,0,12558,12-Nov-2026,12558,0,Paid,N26112701032
+749,13-Oct-2026,V018,Deccan Refrigeration Works Co.,33LDVFU8768A1ZH,Koramangala,Equipment & Maintenance,Fridge repair,38400,0.18,0,0,6912,45312,27-Nov-2026,0,45312,Unpaid,
+752,14-Oct-2026,V042,Tirumala Dairy Agencies,29DBPKE8034F1Z3,Staff Canteen (CK),Dairy,Milk 500 bags,92480,0.05,2312,2312,0,97104,21-Oct-2026,0,97104,Unpaid,
+NC/26-27/666,14/10/26,V047,Nandi Cleaning Supplies Enterprises,29GTACV6107K1Z3,Koramangala,Cleaning & Housekeeping,"Floor cleaner, dishwash",21580,0.18,1942.2,1942.2,0,25464.4,28-Nov-2026,0,25464.4,Unpaid,
+GV0081,15-Oct-2026,V003,Green Valley Poultry Farms Agencies,29HGRGS8519Y1Z2,Koramangala,Meat & Poultry,Boneless chicken,84450,0,0,0,0,84450,15-Oct-2026,84450,0,Paid,N26101600356
+VP/26-27/680,15-Oct-2026,V045,Vinayaka Packaging Enterprises,29NHBDP1327P1ZC,Jayanagar,Packaging,Paper bags & cutlery,63170,0.18,5685.3,5685.3,0,74540.6,22-Oct-2026,74540.6,0,Paid,N26110604510
+MF/26-27/687,16-Oct-2026,V001,Manjunatha Fruits & Vegetables Enterprises,,Central Kitchen - Bommasandra,Vegetables & Fruits,Mixed vegetables - weekly,65790,0,0,0,0,65790,23-Oct-2026,65790,0,Paid,I26110600110
+INV-3120,16-Oct-2026,V014,Ashirwad Oil Mills & Sons,,Staff Canteen (CK),Groceries & Staples,Rice - Sona Masoori,227030,0.05,5675.75,5675.75,0,238381.5,30-Nov-2026,0,238381.5,Unpaid,
+770,16-Oct-2026,V019,Banashankari Cold Drinks Agencies Traders,33SMHZK9893P1Z0,Electronic City,Beverages,Tea & coffee powder,68280,0.18,0,0,12290.4,80570.4,23-Oct-2026,80570.4,0,Paid,I26103001919
+INV-3146,18-Oct-2026,V039,Annapoorna Beverages Traders,29LLSLR2009H1Z3,Whitefield,Beverages,Tea & coffee powder,52800,0.18,4752,4752,0,62304,18-Oct-2026,62304,0,Paid,N26102303995
+SD/26-27/715,19-Oct-2026,V031,Sai Durga Vegetables Pvt Ltd,29RDLNZ7651A1ZG,Central Kitchen - Bommasandra,Vegetables & Fruits,Mixed vegetables - weekly,25130,0,0,0,0,25130,19-Oct-2026,25130,0,Paid,N26103003144
+BD/26-27/722,20-Oct-2026,V002,Basaveshwara Dairy Agencies Co.,29ZTMXM1068F1Z4,Koramangala,Dairy,Curd & paneer,53150,0.05,1328.75,1328.75,0,55807.5,04-Dec-2026,0,55807.5,Unpaid,
+SG0089,20-Oct-2026,V005,Sri Ganesh Paper Products Traders,29WVYEB5438U1ZD,Central Kitchen - Bommasandra,Packaging,Delivery containers,74880,0.18,6739.2,6739.2,0,88358.4,27-Oct-2026,88358.4,0,Paid,N26110600554
+SL0090,20/10/26,V033,Sri Lakshmi Poultry Farms Traders,,Central Kitchen - Bommasandra,Meat & Poultry,Eggs (trays),154020,0,0,0,0,154020,19-Nov-2026,154020,0,Paid,N26112703361
+VP/26-27/743,21-Oct-2026,V024,Vinayaka Provision Stores Agencies,29JSUDB7442H1Z8,Staff Canteen (CK),Groceries & Staples,Dals & pulses,236060,0.05,5901.5,5901.5,0,247863,28-Oct-2026,247863,0,Paid,R26103002467
+RR/26-27/750,21-10-2026,V044,Raghavendra Rice Traders Pvt Ltd,29HGWVL2856G1Z2,Central Kitchen - Bommasandra,Groceries & Staples,Spices & masala,258110,0.05,6452.75,6452.75,0,271015.5,21-Oct-2026,271015.5,0,Paid,R26103004468
+OS/26-27/757,22-Oct-2026,V008,Om Sai Engineering Services,29MSCWB4932H1Z1,Electronic City,Equipment & Maintenance,Fridge repair,54230,0.18,4880.7,4880.7,0,63991.399999999994,21-Nov-2026,63991.4,-7.275957614183426e-12,Paid,N26112700861
+INV-3250,22-Oct-2026,V045,VINAYAKA PACKAGING ENTERPRISES,29NHBDP1327P1ZC,Central Kitchen - Bommasandra,Packaging,Paper bags & cutlery,79910,0.18,7191.9,7191.9,0,94293.8,29-Oct-2026,94293.8,-1.4551915228366852e-11,Paid,
+SR/26-27/771,23-Oct-2026,V009,Sri Renuka Beverages Traders,29FJAZN1333J1Z9,Malleshwaram,Beverages,Tea & coffee powder,35810,0.18,3222.9,3222.9,0,42255.8,07-Dec-2026,0,42255.8,Unpaid,
+INV-3276,23 Oct 2026,V049,Green Valley Beverages,29FCGPP4087P1Z7,JP Nagar,Beverages,Tea & coffee powder,66750,0.18,6007.5,6007.5,0,78765,22-Nov-2026,0,78765,Unpaid,
+NB/26-27/785,25-10-2026,V010,Navaratna Bakers Pvt Ltd,29JYAYS3470Y1ZH,Electronic City,Bakery,Cakes & pastries,10280,0.05,257,257,0,10794,24-Nov-2026,0,10794,Unpaid,
+809,25-Oct-2026,V012,BASAVESHWARA MILK DISTRIBUTORS AGENCIES,29MVYEK2752M1Z9,Staff Canteen (CK),Dairy,Butter & ghee,129160,0.05,3229,3229,0,135618,01-Nov-2026,135618,0,Paid,I26111301291
+INV-3315,25-Oct-2026,V038,Raghavendra Refrigeration,29JFTNH4496L1Z1,JP Nagar,Equipment & Maintenance,AMC - cold room,49310,0.18,4437.9,4437.9,0,58185.8,24-Nov-2026,29000,29185.800000000003,Part paid,N26112703833
+AM0100,26-Oct-2026,V043,AMMA MEAT SUPPLIERS PVT LTD,,Electronic City,Meat & Poultry,Eggs (trays),173790,0,0,0,0,173790,25-Nov-2026,0,173790,Unpaid,
+818,27-Oct-2026,V020,Sri Lakshmi Bakers Traders,29URTPH9668D1Z7,Malleshwaram,Bakery,Buns & bread,14910,0.05,372.75,372.75,0,15655.5,03-Nov-2026,0,15655.5,Unpaid,
+BC0102,27-Oct-2026,V023,Banashankari Chicken Centre Co.,29MAYSF6981R1Z8,Central Kitchen - Bommasandra,Meat & Poultry,Boneless chicken,67710,0,0,0,0,67710,03-Nov-2026,67710,0,Paid,
+INV-3367,28-Oct-2026,V036,Vinayaka Fuel Services,29WFZEN7173W1ZD,Malleshwaram,LPG / Fuel,Commercial LPG cylinders 19 kg,26980,0.18,2428.2,2428.2,0,31836.4,12-Nov-2026,0,31836.4,Unpaid,
+SK/26-27/834,28/10/26,V050,SRI KRISHNA BAKERS & SONS,33HKHPJ2041G1Z9,Koramangala,Bakery,Buns & bread,28080,0.05,0,0,1404,29484,27-Nov-2026,0,29484,Unpaid,
+MF0105,29-10-2026,V001,Manjunatha Fruits & Vegetables Enterprises,,Electronic City,Vegetables & Fruits,Mixed vegetables - weekly,62330,0,0,0,0,62330,05-Nov-2026,62330,0,Paid,I26112000153
+SK/26-27/848,29-Oct-2026,V050,Sri Krishna Bakers and Sons,33HKHPJ2041G1Z9,Central Kitchen - Bommasandra,Bakery,Buns & bread,16480,0.05,0,0,824,17304,28-Nov-2026,0,17304,Unpaid,
+836,30 Oct 2026,V014,Ashirwad Oil,29WLFXR3497S1Z5,Central Kitchen - Bommasandra,Groceries & Staples,Dals & pulses,245490,0.05,6137.25,6137.25,0,257764.5,14-Dec-2026,0,257764.5,Unpaid,
+SR/26-27/862,30-Oct-2026,V022,Shri Renuka Dairy Products Agencies,29AMKTH6636J1Z0,JP Nagar,Dairy,Milk 500 bags,103340,0.05,2583.5,2583.5,0,108507,29-Nov-2026,0,108507,Unpaid,
+INV-3445,31/10/26,V017,Green Valley Hygiene Solutions Enterprises,29GFPAP9993C1ZB,Indiranagar,Cleaning & Housekeeping,"Garbage bags, gloves",13530,0.18,1217.7,1217.7,0,15965.4,30-Nov-2026,0,15965.4,Unpaid,
+KF/26-27/876,31-Oct-2026,V041,Kaveri Fruits & Vegetables Enterprises,29URHXL5383S1Z6,HSR Layout,Vegetables & Fruits,Mixed vegetables - weekly,29500,0,0,0,0,29500,15-Nov-2026,18000,11500,Part paid,I26112704118
+GV/26-27/883,31-10-2026,V049,Green Valley Beverages,29FCGPP4087P1Z7,Jayanagar,Beverages,Soft drinks & water,35100,0.18,3159,3159,0,41418,30-Nov-2026,0,41418,Unpaid,
+SL0112,01 Nov 2026,V028,Sri Lakshmi,29DFMFR3776N1Z4,Malleshwaram,Equipment & Maintenance,Burner servicing,9670,0.18,870.3,870.3,0,11410.6,08-Nov-2026,11410.6,-1.8189894035458565e-12,Paid,N26112002879
+AG/26-27/897,02-Nov-2026,V016,Ashirwad Gas,29AZACP1211X1ZF,Central Kitchen - Bommasandra,LPG / Fuel,Commercial LPG cylinders 19 kg,43530,0.18,3917.7,3917.7,0,51365.399999999994,02-Nov-2026,51365.4,-7.275957614183426e-12,Paid,I26111301620
+AB0114,02-Nov-2026,V040,Amma Bakers,29WKBWR8671R1Z3,HSR Layout,Bakery,Buns & bread,38700,0.05,967.5,967.5,0,40635,02-Nov-2026,40635,0,Paid,N26110604054
+VR/26-27/911,02-Nov-2026,V048,Venkateshwara Refrigeration Works Pvt Ltd,29MZTXB7695K1ZF,Jayanagar,Equipment & Maintenance,Fridge repair,56810,0.18,5112.9,5112.9,0,67035.8,02-Dec-2026,0,67035.8,Unpaid,
+GV0116,04-Nov-2026,V003,Green Valley,29HGRGS8519Y1Z2,JP Nagar,Meat & Poultry,Mutton,61880,0,0,0,0,61880,04-Nov-2026,61880,0,Paid,I26111300324
+866,07-Nov-2026,V023,Banashankari Chicken Centre Co.,29MAYSF6981R1Z8,Central Kitchen - Bommasandra,Meat & Poultry,Mutton,90610,0,0,0,0,90610,14-Nov-2026,90610,0,Paid,I26112002323
+SB/26-27/932,07/11/26,V029,Srinivasa Beverages,29MKBPK6297H1ZB,Jayanagar,Beverages,Tea & coffee powder,47330,0.18,4259.7,4259.7,0,55849.399999999994,07-Nov-2026,55849.4,-7.275957614183426e-12,Paid,N26112002987
+SB/26-27/939,08-Nov-2026,V030,Shree Balaji,33NEGPC3770S1Z8,Malleshwaram,Bakery,Buns & bread,33940,0.05,0,0,1697,35637,08-Dec-2026,0,35637,Unpaid,
+875,10-Nov-2026,V002,Basaveshwara Dairy Agencies Co.,29ZTMXM1068F1Z4,Staff Canteen (CK),Dairy,Butter & ghee,33970,0.05,849.25,849.25,0,35668.5,25-Dec-2026,0,35668.5,Unpaid,
+SK/26-27/953,12/11/26,V021,Sri Krishna Fresh Veg Suppliers Traders,,Central Kitchen - Bommasandra,Vegetables & Fruits,"Onion, tomato, potato",84840,0,0,0,0,84840,19-Nov-2026,84840,0,Paid,I26112702188
+INV-3614,12-Nov-2026,V046,Green Valley Gas Agencies Agencies,33MGLKN2157B1ZG,Koramangala,LPG / Fuel,Commercial LPG cylinders 19 kg,27200,0.18,0,0,4896,32096,19-Nov-2026,0,32096,Unpaid,
+GV0123,12-Nov-2026,V046,Green Valley Gas Agencies Agencies,33MGLKN2157B1ZG,Indiranagar,LPG / Fuel,Commercial LPG cylinders 19 kg,13720,0.18,0,0,2469.6,16189.6,19-Nov-2026,16189.6,0,Paid,N26112704658
+MO/26-27/974,13-Nov-2026,V004,Malnad Oil Mills Pvt Ltd,29NGHJW7398C1Z9,Staff Canteen (CK),Groceries & Staples,"Atta, maida, rava",93470,0.05,2336.75,2336.75,0,98143.5,28-Nov-2026,0,98143.5,Unpaid,
+890,13/11/26,V013,Hoysala Meat Suppliers Pvt Ltd,29KMXVZ9997V1Z9,Central Kitchen - Bommasandra,Meat & Poultry,Eggs (trays),126490,0,0,0,0,126490,13-Dec-2026,0,126490,Unpaid,
+INV-3666,14-Nov-2026,V038,Raghavendra Refrigeration Works Traders,29JFTNH4496L1Z1,Malleshwaram,Equipment & Maintenance,Exhaust hood cleaning,57660,0.18,5189.4,5189.4,0,68038.8,14-Dec-2026,0,68038.8,Unpaid,
+896,15-Nov-2026,V025,Banashankari Paper Products,29ZSDWR1576R1Z9,Whitefield,Packaging,Foil & cling wrap,25350,0.18,2281.5,2281.5,0,29913,15-Nov-2026,29913,0,Paid,I26112002562
+OS/26-27/1002,15-Nov-2026,V034,Om Sai Wholesale Traders Agencies,29SSHVJ5043A1Z4,Central Kitchen - Bommasandra,Groceries & Staples,Rice - Sona Masoori,135320,0.05,3383,3383,0,142086,22-Nov-2026,0,142086,Unpaid,
+SB0129,16-Nov-2026,V032,Shree Balaji Milk Distributors Traders,,JP Nagar,Dairy,Cream & cheese,37280,0.05,932,932,0,39144,01-Dec-2026,0,39144,Unpaid,
+905,19-11-2026,V010,Navaratna Bakers Pvt Ltd,,Jayanagar,Bakery,Cakes & pastries,25630,0.05,640.75,640.75,0,26911.5,19-Dec-2026,0,26911.5,Unpaid,
+SF/26-27/1023,19-Nov-2026,V011,Srinivasa Fruits & Vegetables Traders,,Staff Canteen (CK),Vegetables & Fruits,Greens & herbs,68700,0,0,0,0,68700,04-Dec-2026,0,68700,Unpaid,
+OS0132,20-Nov-2026,V008,Om Sai Engineering Services,29MSCWB4932H1Z1,Electronic City,Equipment & Maintenance,Fridge repair,47120,0.18,4240.8,4240.8,0,55601.600000000006,20-Dec-2026,0,55601.600000000006,Unpaid,
+914,20-Nov-2026,V035,GREEN VALLEY PLASTICS TRADERS,29JAJTN8757B1Z6,JP Nagar,Packaging,Paper bags & cutlery,61350,0.18,5521.5,5521.5,0,72393,04-Jan-2027,0,72393,Unpaid,
+INV-3770,20-Nov-2026,V045,Vinayaka Packaging Enterprises,29NHBDP1327P1ZC,Whitefield,Packaging,Foil & cling wrap,69480,0.18,6253.2,6253.2,0,81986.4,27-Nov-2026,0,81986.4,Unpaid,
+NC/26-27/1051,21-Nov-2026,V047,Nandi Cleaning Supplies Enterprises,29GTACV6107K1Z3,Malleshwaram,Cleaning & Housekeeping,"Floor cleaner, dishwash",5760,0.18,518.4,518.4,0,6796.799999999999,05-Jan-2027,0,6796.799999999999,Unpaid,
+SR0136,22-Nov-2026,V022,Shri Renuka Dairy Products Agencies,29AMKTH6636J1Z0,HSR Layout,Dairy,Milk 500 bags,137350,0.05,3433.75,3433.75,0,144217.5,22-Dec-2026,0,144217.5,Unpaid,
+INV-3809,23-11-2026,V022,Sri Renuka Dairy Products Agencies,29AMKTH6636J1Z0,Whitefield,Dairy,Butter & ghee,34520,0.05,863,863,0,36246,23-Dec-2026,0,36246,Unpaid,
+929,23/11/26,V025,Banashankari Paper Products,29ZSDWR1576R1Z9,Electronic City,Packaging,Foil & cling wrap,50880,0.18,4579.2,4579.2,0,60038.399999999994,23-Nov-2026,0,60038.399999999994,Unpaid,
+932,23-Nov-2026,V027,SRINIVASA CLEANING SUPPLIES PVT LTD,29BFBNW7824W1ZH,Indiranagar,Cleaning & Housekeeping,"Floor cleaner, dishwash",18140,0.18,1632.6,1632.6,0,21405.199999999997,23-Dec-2026,0,21405.199999999997,Unpaid,
+935,24-Nov-2026,V026,Basaveshwara Gas Agencies Agencies,33NJKRS6840Z1ZH,Jayanagar,LPG / Fuel,Commercial LPG cylinders 19 kg,40170,0.18,0,0,7230.6,47400.6,24-Nov-2026,0,47400.6,Unpaid,
+RR/26-27/1093,24-11-2026,V044,Raghavendra Rice Traders Private Limited,29HGWVL2856G1Z2,Staff Canteen (CK),Groceries & Staples,Spices & masala,140890,0.05,3522.25,3522.25,0,147934.5,24-Nov-2026,0,147934.5,Unpaid,
+SB/26-27/1100,25-Nov-2026,V032,Shree Balaji Milk Distributors Traders,29ABNYH2992F1ZB,Whitefield,Dairy,Curd & paneer,51030,0.05,1275.75,1275.75,0,53581.5,10-Dec-2026,0,53581.5,Unpaid,
+MO/26-27/1107,26 Nov 2026,V004,Malnad Oil Mills Private Limited,29NGHJW7398C1Z9,Staff Canteen (CK),Groceries & Staples,Dals & pulses,219450,0.05,5486.25,5486.25,0,230422.5,11-Dec-2026,0,230422.5,Unpaid,
+OS0144,26 Nov 2026,V034,OM SAI WHOLESALE TRADERS AGENCIES,29SSHVJ5043A1Z4,Central Kitchen - Bommasandra,Groceries & Staples,Rice - Sona Masoori,262990,0.05,6574.75,6574.75,0,276139.5,03-Dec-2026,0,276139.5,Unpaid,
+GV0145,26-Nov-2026,V049,Green Valley,29FCGPP4087P1Z7,Jayanagar,Beverages,Soft drinks & water,74610,0.18,6714.9,6714.9,0,88039.79999999999,26-Dec-2026,0,88039.79999999999,Unpaid,
+GV0146,27-Nov-2026,V035,Green Valley Plastics Traders,29JAJTN8757B1Z6,Malleshwaram,Packaging,Foil & cling wrap,24640,0.18,2217.6,2217.6,0,29075.199999999997,11-Jan-2027,0,29075.199999999997,Unpaid,
+956,28 Nov 2026,V042,Tirumala Dairy Agencies,29DBPKE8034F1Z3,Whitefield,Dairy,Butter & ghee,70670,0.05,1766.75,1766.75,0,74203.5,05-Dec-2026,0,74203.5,Unpaid,
+INV-3952,29-Nov-2026,V043,AMMA MEAT SUPPLIERS PVT LTD,,HSR Layout,Meat & Poultry,Eggs (trays),59180,0,0,0,0,59180,29-Dec-2026,0,59180,Unpaid,
+962,30-Nov-2026,V031,Sai Durga Vegetables Pvt Ltd,29RDLNZ7651A1ZG,Indiranagar,Vegetables & Fruits,Greens & herbs,73780,0,0,0,0,73780,30-Nov-2026,0,73780,Unpaid,
+INV-3978,30-Nov-2026,V047,Nandi Cleaning Supplies Enterprises,29GTACV6107K1Z3,Jayanagar,Cleaning & Housekeeping,"Garbage bags, gloves",9180,0.18,826.2,826.2,0,10832.4,14-Jan-2027,0,10832.4,Unpaid,
