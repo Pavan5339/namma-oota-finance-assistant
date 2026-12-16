@@ -139,11 +139,13 @@ with the function.
 Because the client sends its conversation context back with each message, the
 serverless version keeps follow-ups without server-side state.
 
-**Telegram is wired but switched off**: set `TELEGRAM_BOT_TOKEN` and run
-`python3 -m app.server --telegram-poll` (laptop) or
-`python3 -m app.server --set-webhook https://your-deployment` (webhook). No code
-change is needed to move the same engine onto WhatsApp/Slack later; the engine
-returns text, the adapter only delivers it.
+**Telegram is wired and live**: [@nammaootaanalyst_bot](https://t.me/nammaootaanalyst_bot)
+answers the same questions in a chat, through the same engine. Locally, set
+`TELEGRAM_BOT_TOKEN` and run `python3 -m app.server --telegram-poll`; on a host,
+either set the env var and point `setWebhook` at `/telegram`, or (when you cannot
+set env vars) point it at `/telegram/<bot token>`, which the handler also accepts.
+No code change is needed to move the same engine onto WhatsApp/Slack later; the
+engine returns text, the adapter only delivers it.
 
 ## AI tools
 

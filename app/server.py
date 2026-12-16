@@ -97,11 +97,16 @@ def app(environ, start_response):
     path = environ.get("PATH_INFO", "/").rstrip("/") or "/"
     # Hosted runtimes rewrite /api/ask and /health onto this one function and may
     # hand us the rewritten path, so route on the suffix as well as the exact path.
+    telegram_token_from_path = None
     if path.endswith("/ask"):
         path = "/api/ask"
     elif path.endswith("/health"):
         path = "/health"
-    elif path.endswith("/telegram"):
+    elif "/telegram" in path:
+        # /telegram, or /telegram/<bot token> for hosts where setting an env var
+        # is not possible; the token is then part of the secret webhook URL.
+        tail = path.split("/telegram", 1)[1].strip("/")
+        telegram_token_from_path = tail or None
         path = "/telegram"
     method = environ.get("REQUEST_METHOD", "GET").upper()
 
@@ -137,7 +142,7 @@ def app(environ, start_response):
             update = json.loads(_read_body(environ) or b"{}")
         except json.JSONDecodeError:
             return _json_response(start_response, {"ok": False}, "400 Bad Request")
-        token = os.environ.get("TELEGRAM_BOT_TOKEN")
+        token = os.environ.get("TELEGRAM_BOT_TOKEN") or telegram_token_from_path
         secret = os.environ.get("TELEGRAM_WEBHOOK_SECRET")
         if secret:
             got = environ.get("HTTP_X_TELEGRAM_BOT_API_SECRET_TOKEN", "")
